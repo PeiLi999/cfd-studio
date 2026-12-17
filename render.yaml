@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: cfd-studio-peili999
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    autoDeployTrigger: "off"
+    healthCheckPath: /health
+    envVars:
+      - key: CFD_ORIGIN
+        value: https://peili999.github.io
+      - key: CFD_KEY
+        generateValue: true
